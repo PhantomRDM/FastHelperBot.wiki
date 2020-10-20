@@ -1,1 +1,1 @@
-首頁
+關於FastHelpBot的支援百科
